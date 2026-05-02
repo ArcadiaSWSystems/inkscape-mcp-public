@@ -1,0 +1,51 @@
+{
+  "name": "inkscape-mcp",
+  "version": "0.2.2",
+  "description": "MCP server for Inkscape workflows — create, inspect, edit, and export SVG through a clean agent-friendly interface",
+  "author": "Agustin",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "inkscape-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist', {recursive: true, force: true})\"",
+    "prebuild": "npm run clean",
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "npm run build",
+    "dev": "tsx src/server.ts",
+    "start": "node dist/server.js",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "smoke": "tsx test/smoke.ts",
+    "smoke:edge": "tsx test/edge-smoke.ts",
+    "smoke:layers": "tsx test/layers-smoke.ts",
+    "smoke:transform": "tsx test/transform-smoke.ts",
+    "smoke:style": "tsx test/style-smoke.ts",
+    "smoke:export": "tsx test/export-smoke.ts",
+    "smoke:create": "tsx test/create-smoke.ts",
+    "smoke:z-order": "tsx test/z-order-smoke.ts",
+    "smoke:trace": "tsx test/trace-smoke.ts",
+    "validate:host": "npm run build && tsx test/host-validation.ts",
+    "install-mcp": "npm run build && node scripts/install-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "inkscape",
+    "svg",
+    "vector"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "fast-xml-parser": "^4.5.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.3"
+  }
+}

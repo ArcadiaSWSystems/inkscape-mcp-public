@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <g id="layer1" inkscape:groupmode="layer" inkscape:label="Background" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <rect id="bg1" x="0" y="0" width="400" height="300" fill="#eeeeee" />
+  </g>
+  <g id="layer2" inkscape:groupmode="layer" inkscape:label="Foreground" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <g id="shapeGroup" transform="translate(5,10)">
+      <circle id="circle1" cx="40" cy="50" r="20" fill="#ff00ff" />
+      <rect id="card1" x="100" y="120" width="80" height="40" fill="#00aaff" transform="rotate(5)" />
+    </g>
+  </g>
+</svg>

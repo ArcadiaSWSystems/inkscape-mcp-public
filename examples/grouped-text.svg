@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <g id="layer1" inkscape:groupmode="layer" inkscape:label="Layer 1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
+    <g id="group1">
+      <rect x="10" y="20" width="50" height="40" fill="#112233" />
+      <text id="text2" x="100" y="80">
+        <tspan>Hello</tspan>
+        <tspan>World</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
